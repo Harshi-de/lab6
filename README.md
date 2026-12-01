@@ -1,2 +1,2 @@
 # lab6
-today is Tuesday
+today is wednesday
